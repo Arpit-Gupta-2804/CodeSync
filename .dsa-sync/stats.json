@@ -2,14 +2,14 @@
   "difficulty": {
     "Easy": 13,
     "Hard": 0,
-    "Medium": 9
+    "Medium": 10
   },
   "languages": {
-    "Java": 22
+    "Java": 23
   },
   "platforms": {
     "gfg": 13,
-    "leetcode": 9
+    "leetcode": 10
   },
   "solvedProblems": [
     "Leetcode/General/count-commas-in-range.java",
@@ -33,28 +33,29 @@
     "GFG/Arrays/missing-in-array.java",
     "Leetcode/Sliding Window/longest-substring-without-repeating-characters.java",
     "Leetcode/Hash Table/two-sum.java",
-    "Leetcode/Dynamic Programming/cheapest-flights-within-k-stops.java"
+    "Leetcode/Dynamic Programming/cheapest-flights-within-k-stops.java",
+    "Leetcode/Array/maximum-product-of-three-elements-after-one-replacement.java"
   ],
   "topics": {
-    "Array": 5,
+    "Array": 6,
     "Arrays": 10,
+    "Breadth-First Search": 1,
+    "Depth-First Search": 1,
     "Dynamic Programming": 5,
-    "Greedy": 4,
+    "Graph Theory": 1,
+    "Greedy": 5,
     "Hash Table": 2,
-    "Math": 2,
+    "Heap (Priority Queue)": 1,
+    "Math": 3,
     "Memoization": 1,
     "Quicksort": 1,
     "Searching": 3,
+    "Shortest Path": 1,
     "Sliding Window": 1,
-    "Sorting": 1,
+    "Sorting": 2,
     "String": 1,
     "Strings": 2,
-    "Two Pointers": 1,
-    "Depth-First Search": 1,
-    "Breadth-First Search": 1,
-    "Graph Theory": 1,
-    "Heap (Priority Queue)": 1,
-    "Shortest Path": 1
+    "Two Pointers": 1
   },
-  "totalSolved": 22
+  "totalSolved": 23
 }
