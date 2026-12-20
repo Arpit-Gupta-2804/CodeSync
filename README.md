@@ -8,7 +8,7 @@ Automatically sync accepted LeetCode and GFG solutions to GitHub.
 
 | Language | Problems Solved |
 |:---------|----------------:|
-| Java | 24 |
+| Java | 25 |
 
 ## Topics
 
@@ -39,16 +39,16 @@ Automatically sync accepted LeetCode and GFG solutions to GitHub.
 | Platform | Problems Solved | 
 | :---------|----------------:|
 | gfg | 13 |
-| leetcode | 11 |
-| **Total** | **24** |
+| leetcode | 12 |
+| **Total** | **25** |
 
 ## Difficulty
     
 | Difficulty | Problems Solved |
 |:-----------|----------------|
-| Easy | 14 |
+| Easy | 15 |
 | Hard | 0 |
 | Medium | 10 |
-| **Total** | **24** |
+| **Total** | **25** |
 
 <!-- DSA-SYNC:STATS:END -->
