@@ -11,7 +11,7 @@ class Solution {
                 if(mx < nums[j]){
                     mx = nums[j];
                 } 
-                sum += (mx - mi); 
+                sum += (mx - mi);
             }   
         }
         return sum;
