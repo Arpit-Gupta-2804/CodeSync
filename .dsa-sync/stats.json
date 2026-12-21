@@ -52,16 +52,16 @@
     "Heap (Priority Queue)": 1,
     "Math": 3,
     "Memoization": 1,
+    "Monotonic Stack": 1,
     "Quicksort": 1,
     "Searching": 3,
     "Shortest Path": 1,
     "Sliding Window": 1,
     "Sorting": 2,
+    "Stack": 1,
     "String": 2,
     "Strings": 2,
-    "Two Pointers": 1,
-    "Stack": 1,
-    "Monotonic Stack": 1
+    "Two Pointers": 1
   },
   "totalSolved": 27
 }
