@@ -1,6 +1,6 @@
 class Solution {
     public long subArrayRanges(int[] nums) {
-        long sum = 0;
+        long sum = 0; // sum is the result of the problem
         for(int i=0; i<nums.length; i++){
             long mi = Integer.MAX_VALUE;
             long mx = Integer.MIN_VALUE;
