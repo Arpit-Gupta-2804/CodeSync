@@ -29,12 +29,12 @@ Automatically sync accepted LeetCode and GFG solutions to GitHub.
 | Graph Theory | 1 |
 | Heap (Priority Queue) | 1 |
 | Memoization | 1 |
+| Monotonic Stack | 1 |
 | Quicksort | 1 |
 | Shortest Path | 1 |
 | Sliding Window | 1 |
-| Two Pointers | 1 |
 | Stack | 1 |
-| Monotonic Stack | 1 |
+| Two Pointers | 1 |
 
 ## Progress
     
