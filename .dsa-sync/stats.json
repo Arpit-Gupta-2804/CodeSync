@@ -1,14 +1,14 @@
 {
   "difficulty": {
-    "Easy": 15,
+    "Easy": 16,
     "Hard": 0,
     "Medium": 12
   },
   "languages": {
-    "Java": 27
+    "Java": 28
   },
   "platforms": {
-    "gfg": 13,
+    "gfg": 14,
     "leetcode": 14
   },
   "solvedProblems": [
@@ -38,11 +38,12 @@
     "Leetcode/String/replace-all-digits-with-characters.java",
     "Leetcode/General/total-character-score.java",
     "Leetcode/General/sum-of-subarray-extremum-ratios-iii.java",
-    "Leetcode/Stack/sum-of-subarray-ranges.java"
+    "Leetcode/Stack/sum-of-subarray-ranges.java",
+    "GFG/Arrays/original-array-from-prefix-sums.java"
   ],
   "topics": {
     "Array": 7,
-    "Arrays": 10,
+    "Arrays": 11,
     "Breadth-First Search": 1,
     "Depth-First Search": 1,
     "Dynamic Programming": 5,
@@ -63,5 +64,5 @@
     "Strings": 2,
     "Two Pointers": 1
   },
-  "totalSolved": 27
+  "totalSolved": 28
 }
