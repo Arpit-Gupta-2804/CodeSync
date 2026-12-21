@@ -8,14 +8,14 @@ Automatically sync accepted LeetCode and GFG solutions to GitHub.
 
 | Language | Problems Solved |
 |:---------|----------------:|
-| Java | 26 |
+| Java | 27 |
 
 ## Topics
 
 | Topic | Problems Solved |
 | :------|----------------:|
 | Arrays | 10 |
-| Array | 6 |
+| Array | 7 |
 | Dynamic Programming | 5 |
 | Greedy | 5 |
 | Math | 3 |
@@ -33,14 +33,16 @@ Automatically sync accepted LeetCode and GFG solutions to GitHub.
 | Shortest Path | 1 |
 | Sliding Window | 1 |
 | Two Pointers | 1 |
+| Stack | 1 |
+| Monotonic Stack | 1 |
 
 ## Progress
     
 | Platform | Problems Solved | 
 | :---------|----------------:|
 | gfg | 13 |
-| leetcode | 13 |
-| **Total** | **26** |
+| leetcode | 14 |
+| **Total** | **27** |
 
 ## Difficulty
     
@@ -48,7 +50,7 @@ Automatically sync accepted LeetCode and GFG solutions to GitHub.
 |:-----------|----------------|
 | Easy | 15 |
 | Hard | 0 |
-| Medium | 11 |
-| **Total** | **26** |
+| Medium | 12 |
+| **Total** | **27** |
 
 <!-- DSA-SYNC:STATS:END -->
