@@ -2,14 +2,14 @@
   "difficulty": {
     "Easy": 15,
     "Hard": 0,
-    "Medium": 11
+    "Medium": 12
   },
   "languages": {
-    "Java": 26
+    "Java": 27
   },
   "platforms": {
     "gfg": 13,
-    "leetcode": 13
+    "leetcode": 14
   },
   "solvedProblems": [
     "Leetcode/General/count-commas-in-range.java",
@@ -37,10 +37,11 @@
     "Leetcode/Array/maximum-product-of-three-elements-after-one-replacement.java",
     "Leetcode/String/replace-all-digits-with-characters.java",
     "Leetcode/General/total-character-score.java",
-    "Leetcode/General/sum-of-subarray-extremum-ratios-iii.java"
+    "Leetcode/General/sum-of-subarray-extremum-ratios-iii.java",
+    "Leetcode/Stack/sum-of-subarray-ranges.java"
   ],
   "topics": {
-    "Array": 6,
+    "Array": 7,
     "Arrays": 10,
     "Breadth-First Search": 1,
     "Depth-First Search": 1,
@@ -58,7 +59,9 @@
     "Sorting": 2,
     "String": 2,
     "Strings": 2,
-    "Two Pointers": 1
+    "Two Pointers": 1,
+    "Stack": 1,
+    "Monotonic Stack": 1
   },
-  "totalSolved": 26
+  "totalSolved": 27
 }
