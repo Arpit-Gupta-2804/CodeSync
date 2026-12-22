@@ -1,6 +1,5 @@
 class Solution {
     public ArrayList<Integer> decodeArray(int[] presum) {
-        // code here
         ArrayList<Integer> res = new ArrayList<>();
         
         for(int i=presum.length - 1; i>0; i--){
