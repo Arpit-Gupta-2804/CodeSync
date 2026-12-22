@@ -1,14 +1,14 @@
 {
   "difficulty": {
-    "Easy": 16,
+    "Easy": 17,
     "Hard": 0,
     "Medium": 12
   },
   "languages": {
-    "Java": 28
+    "Java": 29
   },
   "platforms": {
-    "gfg": 14,
+    "gfg": 15,
     "leetcode": 14
   },
   "solvedProblems": [
@@ -39,10 +39,11 @@
     "Leetcode/General/total-character-score.java",
     "Leetcode/General/sum-of-subarray-extremum-ratios-iii.java",
     "Leetcode/Stack/sum-of-subarray-ranges.java",
-    "GFG/Arrays/original-array-from-prefix-sums.java"
+    "GFG/Arrays/original-array-from-prefix-sums.java",
+    "GFG/Arrays/total-point-counts-from-intervals.java"
   ],
   "topics": {
-    "Arrays": 18,
+    "Arrays": 19,
     "Breadth-First Search": 1,
     "Depth-First Search": 1,
     "Dynamic Programming": 5,
@@ -62,5 +63,5 @@
     "Strings": 4,
     "Two Pointers": 1
   },
-  "totalSolved": 28
+  "totalSolved": 29
 }
