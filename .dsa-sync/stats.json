@@ -1,15 +1,15 @@
 {
   "difficulty": {
-    "Easy": 17,
+    "Easy": 18,
     "Hard": 0,
     "Medium": 12
   },
   "languages": {
-    "Java": 29
+    "Java": 30
   },
   "platforms": {
     "gfg": 15,
-    "leetcode": 14
+    "leetcode": 15
   },
   "solvedProblems": [
     "Leetcode/General/count-commas-in-range.java",
@@ -40,7 +40,8 @@
     "Leetcode/General/sum-of-subarray-extremum-ratios-iii.java",
     "Leetcode/Stack/sum-of-subarray-ranges.java",
     "GFG/Arrays/original-array-from-prefix-sums.java",
-    "GFG/Arrays/total-point-counts-from-intervals.java"
+    "GFG/Arrays/total-point-counts-from-intervals.java",
+    "Leetcode/Hash Table/minimum-deletions-for-at-most-k-distinct-characters.java"
   ],
   "topics": {
     "Arrays": 19,
@@ -48,8 +49,8 @@
     "Depth-First Search": 1,
     "Dynamic Programming": 5,
     "Graph Theory": 1,
-    "Greedy": 5,
-    "Hash Table": 2,
+    "Greedy": 6,
+    "Hash Table": 3,
     "Heap (Priority Queue)": 1,
     "Math": 3,
     "Memoization": 1,
@@ -58,10 +59,11 @@
     "Searching": 3,
     "Shortest Path": 1,
     "Sliding Window": 1,
-    "Sorting": 2,
+    "Sorting": 3,
     "Stack": 1,
-    "Strings": 4,
-    "Two Pointers": 1
+    "Strings": 5,
+    "Two Pointers": 1,
+    "Counting": 1
   },
-  "totalSolved": 29
+  "totalSolved": 30
 }
