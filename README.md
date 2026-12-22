@@ -14,16 +14,14 @@ Automatically sync accepted LeetCode and GFG solutions to GitHub.
 
 | Topic | Problems Solved |
 | :------|----------------:|
-| Arrays | 11 |
-| Array | 7 |
+| Arrays | 18 |
 | Dynamic Programming | 5 |
 | Greedy | 5 |
 | Math | 3 |
 | Searching | 3 |
 | Hash Table | 2 |
 | Sorting | 2 |
-| String | 2 |
-| Strings | 2 |
+| Strings | 4 |
 | Breadth-First Search | 1 |
 | Depth-First Search | 1 |
 | Graph Theory | 1 |
