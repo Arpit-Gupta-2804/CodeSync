@@ -42,8 +42,7 @@
     "GFG/Arrays/original-array-from-prefix-sums.java"
   ],
   "topics": {
-    "Array": 7,
-    "Arrays": 11,
+    "Arrays": 18,
     "Breadth-First Search": 1,
     "Depth-First Search": 1,
     "Dynamic Programming": 5,
@@ -60,8 +59,7 @@
     "Sliding Window": 1,
     "Sorting": 2,
     "Stack": 1,
-    "String": 2,
-    "Strings": 2,
+    "Strings": 4,
     "Two Pointers": 1
   },
   "totalSolved": 28
