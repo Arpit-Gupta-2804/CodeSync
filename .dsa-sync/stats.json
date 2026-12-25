@@ -2,13 +2,13 @@
   "difficulty": {
     "Easy": 18,
     "Hard": 0,
-    "Medium": 12
+    "Medium": 13
   },
   "languages": {
-    "Java": 30
+    "Java": 31
   },
   "platforms": {
-    "gfg": 15,
+    "gfg": 16,
     "leetcode": 15
   },
   "solvedProblems": [
@@ -41,11 +41,13 @@
     "Leetcode/Stack/sum-of-subarray-ranges.java",
     "GFG/Arrays/original-array-from-prefix-sums.java",
     "GFG/Arrays/total-point-counts-from-intervals.java",
-    "Leetcode/Hash Table/minimum-deletions-for-at-most-k-distinct-characters.java"
+    "Leetcode/Hash Table/minimum-deletions-for-at-most-k-distinct-characters.java",
+    "GFG/Arrays/longest-equal-subarray-with-k-increments.java"
   ],
   "topics": {
-    "Arrays": 19,
+    "Arrays": 20,
     "Breadth-First Search": 1,
+    "Counting": 1,
     "Depth-First Search": 1,
     "Dynamic Programming": 5,
     "Graph Theory": 1,
@@ -62,8 +64,7 @@
     "Sorting": 3,
     "Stack": 1,
     "Strings": 5,
-    "Two Pointers": 1,
-    "Counting": 1
+    "Two Pointers": 1
   },
-  "totalSolved": 30
+  "totalSolved": 31
 }
