@@ -8,13 +8,13 @@ Automatically sync accepted LeetCode and GFG solutions to GitHub.
 
 | Language | Problems Solved |
 |:---------|----------------:|
-| Java | 30 |
+| Java | 31 |
 
 ## Topics
 
 | Topic | Problems Solved |
 | :------|----------------:|
-| Arrays | 19 |
+| Arrays | 20 |
 | Greedy | 6 |
 | Dynamic Programming | 5 |
 | Strings | 5 |
@@ -23,6 +23,7 @@ Automatically sync accepted LeetCode and GFG solutions to GitHub.
 | Searching | 3 |
 | Sorting | 3 |
 | Breadth-First Search | 1 |
+| Counting | 1 |
 | Depth-First Search | 1 |
 | Graph Theory | 1 |
 | Heap (Priority Queue) | 1 |
@@ -33,15 +34,14 @@ Automatically sync accepted LeetCode and GFG solutions to GitHub.
 | Sliding Window | 1 |
 | Stack | 1 |
 | Two Pointers | 1 |
-| Counting | 1 |
 
 ## Progress
     
 | Platform | Problems Solved | 
 | :---------|----------------:|
-| gfg | 15 |
+| gfg | 16 |
 | leetcode | 15 |
-| **Total** | **30** |
+| **Total** | **31** |
 
 ## Difficulty
     
@@ -49,7 +49,7 @@ Automatically sync accepted LeetCode and GFG solutions to GitHub.
 |:-----------|----------------|
 | Easy | 18 |
 | Hard | 0 |
-| Medium | 12 |
-| **Total** | **30** |
+| Medium | 13 |
+| **Total** | **31** |
 
 <!-- DSA-SYNC:STATS:END -->
