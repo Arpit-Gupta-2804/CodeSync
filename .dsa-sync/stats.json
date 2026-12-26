@@ -2,13 +2,13 @@
   "difficulty": {
     "Easy": 18,
     "Hard": 0,
-    "Medium": 14
+    "Medium": 15
   },
   "languages": {
-    "Java": 32
+    "Java": 33
   },
   "platforms": {
-    "gfg": 17,
+    "gfg": 18,
     "leetcode": 15
   },
   "solvedProblems": [
@@ -43,10 +43,11 @@
     "GFG/Arrays/total-point-counts-from-intervals.java",
     "Leetcode/Hash Table/minimum-deletions-for-at-most-k-distinct-characters.java",
     "GFG/Arrays/longest-equal-subarray-with-k-increments.java",
-    "GFG/Dynamic Programming/nth-term-of-product-sequence.java"
+    "GFG/Dynamic Programming/nth-term-of-product-sequence.java",
+    "GFG/Sorting/minimum-deques-to-sort-array.java"
   ],
   "topics": {
-    "Arrays": 21,
+    "Arrays": 22,
     "Breadth-First Search": 1,
     "Counting": 1,
     "Depth-First Search": 1,
@@ -62,10 +63,10 @@
     "Searching": 3,
     "Shortest Path": 1,
     "Sliding Window": 1,
-    "Sorting": 3,
+    "Sorting": 4,
     "Stack": 1,
     "Strings": 5,
     "Two Pointers": 1
   },
-  "totalSolved": 32
+  "totalSolved": 33
 }
